@@ -194,13 +194,13 @@ Kit.voxel({
     m.box(-12, 2, -8, 24, 18, 16, 'b');
     m.box(-12, 2, -8, 24, 2, 16, 'd');
     m.box(-12, 18, -8, 24, 2, 16, 'l');
-    // screen bezel and screen set back
+    // screen bezel, recess two cubes deep, screen at the bottom of it
     m.box(-11, 5, 7, 16, 13, 1, 'g');
-    m.carve.box(-9, 7, 7, 12, 9, 1);
-    m.box(-9, 7, 6, 12, 9, 2, 's');
-    // glint
-    m.box(-8, 13, 8, 3, 1, 1, 'k');
-    m.set(-8, 12, 8, 'k');
+    m.carve.box(-9, 7, 6, 12, 9, 2);
+    m.box(-9, 7, 5, 12, 9, 1, 's');
+    // glint on the screen
+    m.box(-8, 13, 6, 3, 1, 1, 'k');
+    m.set(-8, 12, 6, 'k');
     // side panel with knobs
     m.box(7, 5, 7, 4, 13, 1, 'd');
     m.box(8, 14, 8, 2, 2, 1, 'k');
@@ -208,8 +208,11 @@ Kit.voxel({
     m.box(8, 6, 8, 2, 1, 1, 'g');
     // antennae base
     m.cylinder(0, 20, 0, 3, 2, 'g');
+    // antennae, doubled so they are thick enough to print
     m.line(0, 22, 0, -8, 32, 0, 'g');
+    m.line(1, 22, 1, -7, 32, 1, 'g');
     m.line(0, 22, 0, 8, 31, 0, 'g');
+    m.line(1, 22, 1, 9, 31, 1, 'g');
     m.sphere(-8, 32, 0, 1, 'y');
     m.sphere(8, 31, 0, 1, 'y');
   }
