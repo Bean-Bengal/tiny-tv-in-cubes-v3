@@ -183,9 +183,10 @@ Kit.voxel({
   palette: { b: '#c9763c', d: '#8f4f24', l: '#e4975a', s: '#7fd3c4', g: '#2a2622', k: '#f2e6c9', y: '#e8c13a', f: '#d9a05b' },
   mm: 2, spin: true, yaw: 0.5, pitch: 0.4,
   build(m) {
-    // feet: two bird feet, each with three splayed toes (2 wide, 2 tall)
+    // feet: two bird feet, each with three splayed toes joined to the heel by a ball row
     [-8, 8].forEach(function (cx) {
       m.box(cx - 1, 0, -1, 2, 2, 4, 'f');
+      m.box(cx - 4, 0, 2, 8, 2, 1, 'f');
       m.box(cx - 4, 0, 3, 2, 2, 3, 'f');
       m.box(cx - 1, 0, 3, 2, 2, 4, 'f');
       m.box(cx + 2, 0, 3, 2, 2, 3, 'f');
